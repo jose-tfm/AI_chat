@@ -1,0 +1,6 @@
+models/
+models_phi3/
+models_phi4_mini/
+__pycache__/
+*.pyc
+.env
